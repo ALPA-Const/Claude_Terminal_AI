@@ -45,6 +45,23 @@ For more installation options, uninstall steps, and troubleshooting, see the [se
 
 2. Navigate to your project directory and run `claude`.
 
+## Web UI
+
+For a full desktop and mobile web interface for Claude Code, see the **[Claude Code UI (claudecodeui)](https://github.com/ALPA-Const/claudecodeui)** repository. It provides:
+
+- **Responsive Design** — Works on desktop, tablet, and mobile
+- **Interactive Chat Interface** — Chat with Claude Code agents from any device
+- **Integrated Shell Terminal** — Direct CLI access via the browser
+- **File Explorer & Git Integration** — View, edit, stage, and commit changes in the UI
+- **Session Management** — Resume conversations and manage multiple sessions
+
+Quick start:
+```bash
+npx @siteboon/claude-code-ui
+```
+
+Then open `http://localhost:3001` — your existing sessions are discovered automatically.
+
 ## Plugins
 
 This repository includes several Claude Code plugins that extend functionality with custom commands and agents. See the [plugins directory](./plugins/README.md) for detailed documentation on available plugins.
